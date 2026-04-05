@@ -8,7 +8,7 @@ A ideia central da atividade e relacionar a pratica com os conceitos estudados e
 
 ## Tecnologias utilizadas
 
-- Java 25
+- Java 17
 - Quarkus
 - JAX-RS com RESTEasy
 - Maven Wrapper
